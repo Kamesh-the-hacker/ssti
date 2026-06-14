@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ZYR Invoice System</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #020617;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  margin: 0;
+  color: #38bdf8;
+}
+
+/* MAIN CONTAINER */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 85vh;
+}
+
+/* CARD */
+.card {
+  background: #020617;
+  padding: 30px;
+  border-radius: 16px;
+  width: 420px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: white;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* RESULT BOX */
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #0f172a;
+  border-radius: 10px;
+  border: 1px solid #334155;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>🧾 ZYR Invoice</h2>
+  <span>Business Tool</span>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+  <div class="card">
+
+    <h3>Create Invoice</h3>
+    <p style="color:#94a3b8;">Generate invoices for your customers instantly.</p>
+
+    <form>
+      <input name="name" placeholder="Enter customer name...">
+      <button>Generate Invoice</button>
+    </form>
+
+    <!-- 🔥 SSTI VULNERABILITY -->
+    <div class="result">
+      <strong>Invoice for:</strong>
+      <p>{{ name }}</p>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
