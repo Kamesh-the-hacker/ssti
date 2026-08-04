@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 # 🔐 Store flag (hidden, not in UI)
 app.config['FLAG'] = {
-    "invoice_flag": "ZYR{ssti_invoice_pro_04}"
+    "invoice_flag": "nexus{ssti_invoice_pro_04}"
 }
 
 @app.route("/")
